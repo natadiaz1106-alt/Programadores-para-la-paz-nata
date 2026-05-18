@@ -1,0 +1,6 @@
+1 buscar la informacion
+2 organizar la informacion
+3 verificar la infotamacion
+4 verificar la confiabilidad del que la publica
+5 verifiacr el sitio donde la publican
+6 selecionar y publicarla
